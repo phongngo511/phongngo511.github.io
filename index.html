@@ -67,7 +67,8 @@
 
   <!-- HERO -->
   <section class="wrap hero">
-    <p class="pill"><svg class="ic"><use href="#i-phone"/></svg> 7 years shipping native iOS apps</p>
+    <div class="hero-top">
+    <div class="hero-copy">
     <h1>Phong Ngo</h1>
     <p class="subtitle">Senior iOS Engineer — Swift, SwiftUI &amp; UIKit</p>
     <p class="lead">
@@ -85,6 +86,12 @@
     <div class="cta">
       <a class="btn primary" href="#work">View case studies <svg class="ic"><use href="#i-arrow"/></svg></a>
       <a class="btn ghost" href="#contact">Open to contract or permanent roles</a>
+    </div>
+    </div>
+    <figure class="hero-art" aria-hidden="true">
+      <canvas id="heroCanvas"></canvas>
+      <figcaption class="hero-caption"><span class="dot"></span><span id="heroCaption">Native iOS</span></figcaption>
+    </figure>
     </div>
 
     <div class="stats">
@@ -147,9 +154,7 @@
             <a class="store-btn" href="https://apps.apple.com/us/app/wedkit/id6783555780" target="_blank" rel="noopener"><svg class="ic"><use href="#i-apple"/></svg><span><small>View on the</small>App Store</span></a>
           </div>
           <div class="shots fold" aria-label="WedKit screenshots">
-            <img src="assets/wedkit-home.jpg" alt="WedKit home: countdown, planning progress and next up" loading="lazy">
-            <img src="assets/wedkit-budget.jpg" alt="WedKit budget tracking" loading="lazy">
-            <img src="assets/wedkit-vendors.jpg" alt="WedKit vendor tracking" loading="lazy">
+            <img class="pano" src="assets/wedkit-screens.jpg" alt="WedKit App Store screenshots: all your celebrations in one plan; partner, family and planner share one plan; see which vendors are booked, confirmed or still waiting" width="1080" height="782" loading="lazy">
           </div>
         </article>
 
@@ -411,6 +416,7 @@
   </div>
 </footer>
 
+<script src="hero.js"></script>
 <script src="main.js"></script>
 </body>
 </html>
