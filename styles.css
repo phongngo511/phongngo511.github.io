@@ -341,3 +341,6 @@ ul { margin: 0; padding: 0; }
 .js-anim .reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s cubic-bezier(.2,.7,.2,1); }
 .js-anim .reveal.in { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* One continuous App Store panorama (icons span the screenshot edges) */
+.shots img.pano { width: 100%; max-width: 540px; min-width: 0; transform: none; border-radius: 14px; }
