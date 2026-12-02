@@ -336,8 +336,6 @@ ul { margin: 0; padding: 0; }
   letter-spacing: 0.06em; text-transform: uppercase; color: var(--faint);
 }
 .hero-caption .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px var(--accent-soft); }
-.hero-caption .hint { display: none; }
-@media (hover: hover) and (min-width: 960px) { .hero-caption .hint { display: inline; } }
 
 /* Scroll reveal (only when JS is on and motion is allowed) */
 .js-anim .reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s cubic-bezier(.2,.7,.2,1); }
