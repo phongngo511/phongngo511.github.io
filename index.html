@@ -67,6 +67,8 @@
 
   <!-- HERO -->
   <section class="wrap hero">
+    <div class="hero-top">
+    <div class="hero-copy">
     <p class="pill"><svg class="ic"><use href="#i-phone"/></svg> 7 years shipping native iOS apps</p>
     <h1>Phong Ngo</h1>
     <p class="subtitle">Senior iOS Engineer — Swift, SwiftUI &amp; UIKit</p>
@@ -85,6 +87,12 @@
     <div class="cta">
       <a class="btn primary" href="#work">View case studies <svg class="ic"><use href="#i-arrow"/></svg></a>
       <a class="btn ghost" href="#contact">Open to contract or permanent roles</a>
+    </div>
+    </div>
+    <figure class="hero-art" aria-hidden="true">
+      <canvas id="heroCanvas"></canvas>
+      <figcaption class="hero-caption"><span class="dot"></span><span id="heroCaption">Native iOS</span><span class="hint"> · move your cursor through it</span></figcaption>
+    </figure>
     </div>
 
     <div class="stats">
@@ -147,9 +155,9 @@
             <a class="store-btn" href="https://apps.apple.com/us/app/wedkit/id6783555780" target="_blank" rel="noopener"><svg class="ic"><use href="#i-apple"/></svg><span><small>View on the</small>App Store</span></a>
           </div>
           <div class="shots fold" aria-label="WedKit screenshots">
-            <img src="assets/wedkit-home.jpg" alt="WedKit home: countdown, planning progress and next up" loading="lazy">
-            <img src="assets/wedkit-budget.jpg" alt="WedKit budget tracking" loading="lazy">
-            <img src="assets/wedkit-vendors.jpg" alt="WedKit vendor tracking" loading="lazy">
+            <img src="assets/wedkit-plan.jpg" alt="WedKit: every celebration in one plan, each with its own budget and checklist" width="400" height="869" loading="lazy">
+            <img src="assets/wedkit-together.jpg" alt="WedKit: partner, family and planner share one plan" width="400" height="869" loading="lazy">
+            <img src="assets/wedkit-seating.jpg" alt="WedKit: drag guests to tables to plan seating" width="400" height="869" loading="lazy">
           </div>
         </article>
 
@@ -411,6 +419,7 @@
   </div>
 </footer>
 
+<script src="hero.js"></script>
 <script src="main.js"></script>
 </body>
 </html>
